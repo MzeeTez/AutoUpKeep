@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600487495261",
+    "project_id": "autoupkeep1",
+    "storage_bucket": "autoupkeep1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600487495261:android:0f0070d6dba9be2c7eafb4",
+        "android_client_info": {
+          "package_name": "com.example.autoupkeep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVVlWqwYc4C6fzoCWQp3w9pNmYxuN2nsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
